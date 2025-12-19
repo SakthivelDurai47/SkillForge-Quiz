@@ -1,0 +1,23 @@
+body {
+  font-family: monospace;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: lightblue;
+  min-height: 100vh;
+}
+
+img {
+  width: 100px;
+  height: 100px;
+  border-radius: 100px;
+}
+.profile {
+  width: 400px;
+  padding: 30px;
+}
+
+.userName {
+  display: flex;
+  gap: 30px;
+}

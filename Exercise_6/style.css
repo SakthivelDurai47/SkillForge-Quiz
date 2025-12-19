@@ -1,0 +1,29 @@
+/* find the mistake */
+
+body {
+  display: flex;
+  min-height: 100vh;
+  align-items: center;
+  justify-content: center;
+  background-color: lightblue;
+}
+
+form {
+  text-align: center;
+  background-color: aliceblue;
+  width: 300px;
+  height: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-radius: 12px;
+}
+
+.btn {
+  width: 40%;
+  margin: 0px auto;
+  background-color: lawngreen;
+  border: none;
+  height: 30px;
+  border-radius: 8px;
+}

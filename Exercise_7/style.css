@@ -1,0 +1,31 @@
+* {
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: lightblue;
+  font-family: monospace;
+}
+
+.container {
+  background-color: aliceblue;
+  width: 300px;
+  height: 230px;
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+input {
+  width: 80%;
+  height: 25px;
+}
+
+button {
+  height: 30px;
+  width: 50%;
+  background-color: lawngreen;
+  /* remove the border */
+  border-radius: 4px;
+}
